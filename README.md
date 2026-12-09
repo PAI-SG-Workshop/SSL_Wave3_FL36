@@ -1,0 +1,94 @@
+# SSL_Wave3_FL36
+
+**PAI-SG SSL / SemiSL Wave 3: 19 more self- and semi-supervised methods on FashionLetters36**
+
+Part of the *Physical AI* reference series of the **Statera Working Group**. Wave 3 of the study that started with
+[SSL_Wave1_FL36](https://github.com/Statera-Workshop/SSL_Wave1_FL36) (6 SSL methods) and
+[SemiSL_Wave2_FL36](https://github.com/Statera-Workshop/SemiSL_Wave2_FL36) (5 semi-supervised methods). Same data,
+splits, backbone and evaluation code; each new method also has a repository of its own (below).
+
+## Tracks and repositories
+
+| Track | Methods | Protocol | Status |
+| --- | --- | --- | --- |
+| G - graph / classical on frozen SSL features | Label Propagation, Label Spreading, GCN, Co-Training, Tri-Training, SS-GMM EM, Seeded K-Means | 5 feature sets x 1 / 5 / 10 % labels x 3 seeds, CPU | done |
+| C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | running |
+| S - self-supervised pre-training | MoCo v2+, SwAV, DenseCL, DINO with the collapse fixes | 50 epochs, kNN / probe (one run per method) | running |
+| D - semi-supervised detection | Dense Teacher style, Soft Teacher style (CenterNet) | FL36, 10 % labels, Barlow Twins init, 30 epochs (one run per mode) | running |
+
+Track G repositories: [SemiSL_Graph_LabelPropagation](https://github.com/Statera-Workshop/SemiSL_Graph_LabelPropagation)
+(LP, LS), [SemiSL_Graph_GCN](https://github.com/Statera-Workshop/SemiSL_Graph_GCN),
+[SemiSL_MultiView_CoTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_CoTraining),
+[SemiSL_MultiView_TriTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_TriTraining),
+[SemiSL_Generative_GMM_EM](https://github.com/Statera-Workshop/SemiSL_Generative_GMM_EM) (SS-GMM EM, Seeded K-Means).
+The repositories of tracks C, S and D are added when their runs are finished.
+
+## Track G results (Crop36 test top-1)
+
+Frozen ResNet-18 features of the 26,716 train / 6,699 test Crop36 crops (BN re-estimated on the train crops,
+L2-normalised); labeled = the crops of the labeled images of the Wave 2 nested splits (1 % = 258 crops, 5 % = 1,340,
+10 % = 2,653); test crops are unlabeled graph / EM nodes, their labels used only for the score. Seeded methods: mean
+of seeds 777 / 778 / 779 (range in brackets).
+
+**VICReg 200 features** (Barlow Twins 200 and SimCLR 200 in `results/graph/g_sweep/summary.md` and the per-method
+repositories)
+
+| Method | 1 % | 5 % | 10 % |
+| --- | --- | --- | --- |
+| kNN (labeled only, k 10) | 0.605 | 0.807 | 0.850 |
+| Label Propagation | 0.760 | 0.848 | 0.868 |
+| Label Spreading | 0.744 | 0.829 | 0.855 |
+| GCN | 0.794 (0.012) | 0.874 (0.003) | 0.886 (0.002) |
+| Tri-Training | 0.718 (0.005) | 0.843 (0.003) | 0.857 (0.000) |
+| SS-GMM EM | 0.702 | 0.707 | 0.718 |
+| Seeded K-Means | 0.636 | 0.632 | 0.629 |
+| Co-Training (Barlow + VICReg) | 0.757 (0.005) | 0.853 (0.001) | 0.876 (0.001) |
+
+**Random-init features**
+
+| Method | 1 % | 5 % | 10 % |
+| --- | --- | --- | --- |
+| kNN (labeled only, k 10) | 0.209 | 0.388 | 0.454 |
+| Label Propagation | 0.104 | 0.345 | 0.453 |
+| Label Spreading | 0.311 | 0.423 | 0.481 |
+| GCN | 0.350 (0.013) | 0.463 (0.015) | 0.484 (0.010) |
+| Tri-Training | 0.205 (0.005) | 0.337 (0.002) | 0.396 (0.001) |
+| SS-GMM EM | 0.286 | 0.325 | 0.351 |
+| Seeded K-Means | 0.196 | 0.241 | 0.237 |
+
+**Supervised features** (backbone trained on all Crop36 labels: an upper reference)
+
+| Method | 1 % | 5 % | 10 % |
+| --- | --- | --- | --- |
+| kNN (labeled only, k 10) | 0.851 | 0.929 | 0.930 |
+| Label Propagation | 0.904 | 0.926 | 0.931 |
+| Label Spreading | 0.905 | 0.923 | 0.927 |
+| GCN | 0.928 (0.001) | 0.932 (0.001) | 0.933 (0.000) |
+| Tri-Training | 0.908 (0.006) | 0.926 (0.001) | 0.928 (0.002) |
+| SS-GMM EM | 0.926 | 0.926 | 0.927 |
+| Seeded K-Means | 0.909 | 0.910 | 0.910 |
+
+- With SSL features the graph methods help most when labels are scarce: at 1 % GCN gains +0.19 and Label
+  Propagation +0.16 over labeled-only kNN on VICReg features; at 10 % the gain is +0.02 to +0.04.
+- The feature set matters more than the method: on random features every method stays below 0.49, on the
+  supervised features all are at 0.85-0.93 already with 1 % labels.
+- Label Propagation's hard clamping fails on random features at 1 % (0.104, below kNN); Label Spreading and GCN do not.
+- Co-Training with Barlow Twins + VICReg views does not beat a GCN on one view; SS-GMM EM and Seeded K-Means stay at
+  the cluster quality of the features (0.63-0.72 and 0.57-0.64 on SSL features at every ratio).
+
+## Code
+
+| File | Content |
+| --- | --- |
+| `code/graph_semisl.py` | Track G: feature extraction and the seven graph / classical methods |
+| `code/semisl_cls.py` | Wave 2 file + the seven Track C methods (`--method`); Wave 2 methods unchanged |
+| `code/ssl_train_ext.py` | Wave 1 file + MoCo v2+, SwAV, DenseCL, DINO-fix (`--method`); SimSiam / Barlow Twins unchanged |
+| `code/semisl_det_v3.py` | `semisl_det_v2.py` + `--mode dense / soft` (generated by `code/tools/make_det_v3.py`) |
+| `code/ssl_train.py`, `knn_diag.py`, `final_eval.py`, `make_label_splits.py`, `queue_runner.sh` | Wave 1 / 2 files (`final_eval.py`: 4 more backbones in its list) |
+| `code/wave3_tests.py`, `smoke_all.sh` | unit tests of every new loss / operation against its paper definition, CPU smoke |
+| `code/gpu_wait.sh`, `jobs_wave3_min.txt` | queue jobs of the runs (every GPU job waits for a free GPU) |
+| `code/tools/` | generators of `semisl_cls.py`, `ssl_train_ext.py` and `semisl_det_v3.py` from the Wave 1 / 2 files (exact replacements) |
+
+Protocol notes for all tracks: same data, splits and evaluation code as Waves 1 and 2; last step / epoch reported;
+deviations from the original papers or reference code are marked `[Unified]` in the code. Third-party code:
+[THIRD_PARTY.md](THIRD_PARTY.md) (USB and solo-learn MIT notices in `licenses/`).

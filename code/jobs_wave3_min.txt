@@ -1,0 +1,19 @@
+# SSL Wave 3 - minimal verification: one run per new method (12-10). name | est minutes | command
+# every GPU job waits for a free GPU (gpu_wait.sh); one job at a time. Queue: SSL_BASE=~/SSL_Wave3
+# ---- classification SemiSL: p10, from scratch, 10k steps, seed 777 (Wave 2 FixMatch / FlexMatch at the same setting: 0.919 / 0.913)
+cls_p10_pimodel_scratch | 9 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 9 && python semisl_cls.py --method pimodel --ratio p10 --init scratch --tag cls_p10_pimodel_scratch --out ~/SSL_Wave3
+cls_p10_vat_scratch | 17 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 17 && python semisl_cls.py --method vat --ratio p10 --init scratch --tag cls_p10_vat_scratch --out ~/SSL_Wave3
+cls_p10_mixmatch_scratch | 17 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 17 && python semisl_cls.py --method mixmatch --ratio p10 --init scratch --tag cls_p10_mixmatch_scratch --out ~/SSL_Wave3
+cls_p10_remixmatch_scratch | 38 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 38 && python semisl_cls.py --method remixmatch --ratio p10 --init scratch --tag cls_p10_remixmatch_scratch --out ~/SSL_Wave3
+cls_p10_uda_scratch | 44 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 44 && python semisl_cls.py --method uda --ratio p10 --init scratch --tag cls_p10_uda_scratch --out ~/SSL_Wave3
+cls_p10_freematch_scratch | 44 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 44 && python semisl_cls.py --method freematch --ratio p10 --init scratch --tag cls_p10_freematch_scratch --out ~/SSL_Wave3
+cls_p10_softmatch_scratch | 44 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 44 && python semisl_cls.py --method softmatch --ratio p10 --init scratch --tag cls_p10_softmatch_scratch --out ~/SSL_Wave3
+# ---- SSL: 50 epochs (Wave 1 50-epoch table), then final_eval (kNN with re-estimated BN, linear probe)
+ssl_moco | 25 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 25 && PHYSICAL_AI_ROOT=$HOME/SSL_Wave3 python ssl_train_ext.py --method moco --epochs 50 --workers 8
+ssl_swav | 22 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 22 && PHYSICAL_AI_ROOT=$HOME/SSL_Wave3 python ssl_train_ext.py --method swav --epochs 50 --workers 8
+ssl_densecl | 30 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 30 && PHYSICAL_AI_ROOT=$HOME/SSL_Wave3 python ssl_train_ext.py --method densecl --epochs 50 --workers 8
+ssl_dinofix | 25 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 25 && PHYSICAL_AI_ROOT=$HOME/SSL_Wave3 python ssl_train_ext.py --method dinofix --epochs 50 --workers 8
+final_eval | 10 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 10 && PHYSICAL_AI_ROOT=$HOME/SSL_Wave3 python final_eval.py
+# ---- detection SemiSL: p10, Barlow200 init, 30 epochs, v2 defaults (Wave 2 UT v2 at 30 epochs for comparison)
+det3_p10_barlow200_dense | 100 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 100 && python semisl_det_v3.py --ratio p10 --init ~/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth --mode dense --tag det3_p10_barlow200_dense
+det3_p10_barlow200_soft | 100 | cd ~/SSL_Wave3/code && bash ~/SSL_Wave3/gpu_wait.sh 100 && python semisl_det_v3.py --ratio p10 --init ~/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth --mode soft --tag det3_p10_barlow200_soft
