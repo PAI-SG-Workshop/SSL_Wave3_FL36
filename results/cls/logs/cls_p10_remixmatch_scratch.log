@@ -1,0 +1,13 @@
+2026-12-10 08:23:28  start cls_p10_remixmatch_scratch: method remixmatch, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init scratch, steps 10000, batch 64 + 64 unlabeled, device cuda
+2026-12-10 08:25:23  step 1000/10000 loss 3.4728 pseudo_acc 0.938 rot 0.781 u1 0.347 lr 0.0297 EMA test top1 0.5089 macro F1 0.4715 (1.9 min)
+2026-12-10 08:27:17  step 2000/10000 loss 3.1003 pseudo_acc 0.875 rot 0.705 u1 0.283 lr 0.0289 EMA test top1 0.8474 macro F1 0.8401 (3.8 min)
+2026-12-10 08:29:10  step 3000/10000 loss 1.5139 pseudo_acc 0.891 rot 0.481 u1 0.346 lr 0.0275 EMA test top1 0.8733 macro F1 0.8662 (5.7 min)
+2026-12-10 08:31:03  step 4000/10000 loss 2.3656 pseudo_acc 0.938 rot 0.378 u1 0.166 lr 0.0256 EMA test top1 0.9145 macro F1 0.9112 (7.6 min)
+2026-12-10 08:32:57  step 5000/10000 loss 3.1370 pseudo_acc 0.938 rot 0.584 u1 0.191 lr 0.0232 EMA test top1 0.9227 macro F1 0.9208 (9.5 min)
+2026-12-10 08:34:51  step 6000/10000 loss 3.5238 pseudo_acc 0.938 rot 0.469 u1 0.145 lr 0.0204 EMA test top1 0.9219 macro F1 0.9192 (11.4 min)
+2026-12-10 08:36:44  step 7000/10000 loss 3.3963 pseudo_acc 0.938 rot 0.591 u1 0.151 lr 0.0172 EMA test top1 0.9195 macro F1 0.9174 (13.3 min)
+2026-12-10 08:38:38  step 8000/10000 loss 2.4276 pseudo_acc 0.906 rot 0.573 u1 0.153 lr 0.0136 EMA test top1 0.9269 macro F1 0.9250 (15.2 min)
+2026-12-10 08:40:32  step 9000/10000 loss 1.2343 pseudo_acc 0.906 rot 0.339 u1 0.162 lr 0.0098 EMA test top1 0.9307 macro F1 0.9289 (17.1 min)
+2026-12-10 08:42:25  step 10000/10000 loss 0.4332 pseudo_acc 0.906 rot 0.512 u1 0.105 lr 0.0059 EMA test top1 0.9279 macro F1 0.9262 (18.9 min)
+2026-12-10 08:42:27  final EMA test top1 0.9279 macro F1 0.9262 | online top1 0.9280 macro F1 0.9270
+2026-12-10 08:42:27  DONE cls_p10_remixmatch_scratch

@@ -1,0 +1,13 @@
+2026-12-10 08:02:28  start cls_p10_vat_scratch: method vat, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init scratch, steps 10000, batch 64 + 64 unlabeled, device cuda
+2026-12-10 08:03:33  step 1000/10000 loss 0.2390 pseudo_acc 0.938 r_adv_px 0.022 lr 0.0297 EMA test top1 0.0693 macro F1 0.0548 (1.1 min)
+2026-12-10 08:04:35  step 2000/10000 loss 0.2538 pseudo_acc 0.953 r_adv_px 0.022 lr 0.0289 EMA test top1 0.8295 macro F1 0.8279 (2.1 min)
+2026-12-10 08:05:38  step 3000/10000 loss 0.2158 pseudo_acc 0.875 r_adv_px 0.023 lr 0.0275 EMA test top1 0.8683 macro F1 0.8628 (3.2 min)
+2026-12-10 08:06:41  step 4000/10000 loss 0.0870 pseudo_acc 0.938 r_adv_px 0.022 lr 0.0256 EMA test top1 0.8660 macro F1 0.8615 (4.2 min)
+2026-12-10 08:07:45  step 5000/10000 loss 0.1793 pseudo_acc 0.938 r_adv_px 0.023 lr 0.0232 EMA test top1 0.8830 macro F1 0.8788 (5.3 min)
+2026-12-10 08:08:48  step 6000/10000 loss 0.1318 pseudo_acc 0.828 r_adv_px 0.022 lr 0.0204 EMA test top1 0.8977 macro F1 0.8942 (6.3 min)
+2026-12-10 08:09:51  step 7000/10000 loss 0.1232 pseudo_acc 0.906 r_adv_px 0.023 lr 0.0172 EMA test top1 0.8989 macro F1 0.8956 (7.4 min)
+2026-12-10 08:10:55  step 8000/10000 loss 0.1007 pseudo_acc 0.891 r_adv_px 0.022 lr 0.0136 EMA test top1 0.8960 macro F1 0.8929 (8.5 min)
+2026-12-10 08:11:58  step 9000/10000 loss 0.0608 pseudo_acc 0.891 r_adv_px 0.022 lr 0.0098 EMA test top1 0.8998 macro F1 0.8975 (9.5 min)
+2026-12-10 08:13:01  step 10000/10000 loss 0.0664 pseudo_acc 0.953 r_adv_px 0.022 lr 0.0059 EMA test top1 0.8986 macro F1 0.8955 (10.6 min)
+2026-12-10 08:13:02  final EMA test top1 0.8986 macro F1 0.8955 | online top1 0.9027 macro F1 0.9010
+2026-12-10 08:13:02  DONE cls_p10_vat_scratch

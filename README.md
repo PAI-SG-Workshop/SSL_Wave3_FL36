@@ -12,7 +12,7 @@ splits, backbone and evaluation code; each new method also has a repository of i
 | Track | Methods | Protocol | Status |
 | --- | --- | --- | --- |
 | G - graph / classical on frozen SSL features | Label Propagation, Label Spreading, GCN, Co-Training, Tri-Training, SS-GMM EM, Seeded K-Means | 5 feature sets x 1 / 5 / 10 % labels x 3 seeds, CPU | done |
-| C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | running |
+| C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | 5 of 7 done, the rest running |
 | S - self-supervised pre-training | MoCo v2+, SwAV, DenseCL, DINO with the collapse fixes | 50 epochs, kNN / probe (one run per method) | running |
 | D - semi-supervised detection | Dense Teacher style, Soft Teacher style (CenterNet) | FL36, 10 % labels, Barlow Twins init, 30 epochs (one run per mode) | running |
 
@@ -21,7 +21,8 @@ Track G repositories: [SemiSL_Graph_LabelPropagation](https://github.com/Statera
 [SemiSL_MultiView_CoTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_CoTraining),
 [SemiSL_MultiView_TriTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_TriTraining),
 [SemiSL_Generative_GMM_EM](https://github.com/Statera-Workshop/SemiSL_Generative_GMM_EM) (SS-GMM EM, Seeded K-Means).
-The repositories of tracks C, S and D are added when their runs are finished.
+Track C repositories: [SemiSL_Consistency_PiModel](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel), [SemiSL_Consistency_VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT), [SemiSL_Consistency_UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA), [SemiSL_Hybrid_MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch), [SemiSL_Hybrid_ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch).
+The repositories of tracks S and D are added when their runs are finished.
 
 ## Track G results (Crop36 test top-1)
 
@@ -75,6 +76,30 @@ repositories)
 - Label Propagation's hard clamping fails on random features at 1 % (0.104, below kNN); Label Spreading and GCN do not.
 - Co-Training with Barlow Twins + VICReg views does not beat a GCN on one view; SS-GMM EM and Seeded K-Means stay at
   the cluster quality of the features (0.63-0.72 and 0.57-0.64 on SSL features at every ratio).
+
+## Track C results (Crop36 test top-1, 10 % labels, from scratch)
+
+Same data, labeled split (10 % of the images = 2,653 labeled crops), ResNet-18, optimiser, 10k steps, seed 777 and
+evaluation as the Wave 2 runs in [SemiSL_Wave2_FL36](https://github.com/Statera-Workshop/SemiSL_Wave2_FL36); method
+hyper-parameters from USB (details in `code/semisl_cls.py`). Wave 3 records the online model next to the EMA
+(0.999) model that Wave 2 reported; the Wave 2 rows are EMA.
+
+| Method | top-1 online | top-1 EMA | macro F1 online | minutes (RTX 4070 Laptop) |
+| --- | --- | --- | --- | --- |
+| [Pi-Model](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel) | 0.898 | 0.873 | 0.897 | 7 |
+| [VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT) | 0.903 | 0.899 | 0.901 | 11 |
+| [UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA) | 0.918 | 0.921 | 0.915 | 64 |
+| FreeMatch | running | | | |
+| SoftMatch | running | | | |
+| [MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch) | 0.919 | 0.915 | 0.916 | 10 |
+| [ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch) | 0.928 | 0.928 | 0.927 | 19 |
+| Wave 2 supervised (labeled only) | - | 0.873 | - | - |
+| Wave 2 FixMatch | - | 0.919 | - | - |
+| Wave 2 FlexMatch | - | 0.913 | - | - |
+
+One run per method: these numbers show that each method works in this setting; they are not a ranking. Minutes are
+wall-clock; the UDA run shared the GPU with another job for most of its time. Per-run files: `results/cls/` (result JSON with the EMA curve and the
+pseudo-label diagnostics, log).
 
 ## Code
 

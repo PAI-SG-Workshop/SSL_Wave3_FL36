@@ -1,0 +1,13 @@
+2026-12-10 07:55:27  start cls_p10_pimodel_scratch: method pimodel, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init scratch, steps 10000, batch 64 + 64 unlabeled, device cuda
+2026-12-10 07:56:10  step 1000/10000 loss 0.2719 pseudo_acc 0.906 lr 0.0297 EMA test top1 0.0403 macro F1 0.0048 (0.7 min)
+2026-12-10 07:56:50  step 2000/10000 loss 0.0432 pseudo_acc 0.906 lr 0.0289 EMA test top1 0.8349 macro F1 0.8319 (1.4 min)
+2026-12-10 07:57:31  step 3000/10000 loss 0.0391 pseudo_acc 0.875 lr 0.0275 EMA test top1 0.8149 macro F1 0.8083 (2.1 min)
+2026-12-10 07:58:11  step 4000/10000 loss 0.0153 pseudo_acc 0.953 lr 0.0256 EMA test top1 0.8079 macro F1 0.7958 (2.7 min)
+2026-12-10 07:58:51  step 5000/10000 loss 0.0128 pseudo_acc 0.828 lr 0.0232 EMA test top1 0.7359 macro F1 0.7314 (3.4 min)
+2026-12-10 07:59:31  step 6000/10000 loss 0.0088 pseudo_acc 0.938 lr 0.0204 EMA test top1 0.7812 macro F1 0.7672 (4.1 min)
+2026-12-10 08:00:12  step 7000/10000 loss 0.0250 pseudo_acc 0.875 lr 0.0172 EMA test top1 0.7943 macro F1 0.7881 (4.7 min)
+2026-12-10 08:00:52  step 8000/10000 loss 0.0039 pseudo_acc 0.922 lr 0.0136 EMA test top1 0.7685 macro F1 0.7706 (5.4 min)
+2026-12-10 08:01:32  step 9000/10000 loss 0.0065 pseudo_acc 0.969 lr 0.0098 EMA test top1 0.8480 macro F1 0.8463 (6.1 min)
+2026-12-10 08:02:13  step 10000/10000 loss 0.0040 pseudo_acc 0.922 lr 0.0059 EMA test top1 0.8734 macro F1 0.8697 (6.8 min)
+2026-12-10 08:02:14  final EMA test top1 0.8734 macro F1 0.8697 | online top1 0.8982 macro F1 0.8969
+2026-12-10 08:02:14  DONE cls_p10_pimodel_scratch
