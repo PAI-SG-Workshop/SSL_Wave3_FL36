@@ -1,0 +1,13 @@
+2026-12-10 19:46:15  start cls_p10_softmatch_scratch: method softmatch, ratio p10 (410 labeled images, 2653 labeled crops, 26716 unlabeled crops), init scratch, steps 10000, batch 64 + 448 unlabeled, device cuda
+2026-12-10 19:49:53  step 1000/10000 loss 0.4620 mu 0.555 mask 0.999 pseudo_acc 0.895 lr 0.0297 EMA test top1 0.2968 macro F1 0.2255 (3.6 min)
+2026-12-10 19:53:28  step 2000/10000 loss 0.1784 mu 0.804 mask 0.977 pseudo_acc 0.938 lr 0.0289 EMA test top1 0.8094 macro F1 0.8034 (7.2 min)
+2026-12-10 19:57:02  step 3000/10000 loss 0.1526 mu 0.905 mask 0.933 pseudo_acc 0.904 lr 0.0275 EMA test top1 0.8943 macro F1 0.8921 (10.8 min)
+2026-12-10 20:00:37  step 4000/10000 loss 0.1308 mu 0.946 mask 0.938 pseudo_acc 0.911 lr 0.0256 EMA test top1 0.8954 macro F1 0.8927 (14.4 min)
+2026-12-10 20:04:11  step 5000/10000 loss 0.1190 mu 0.963 mask 0.938 pseudo_acc 0.933 lr 0.0232 EMA test top1 0.9006 macro F1 0.8967 (17.9 min)
+2026-12-10 20:07:46  step 6000/10000 loss 0.1078 mu 0.971 mask 0.933 pseudo_acc 0.920 lr 0.0204 EMA test top1 0.9067 macro F1 0.9044 (21.5 min)
+2026-12-10 20:11:20  step 7000/10000 loss 0.0705 mu 0.976 mask 0.931 pseudo_acc 0.926 lr 0.0172 EMA test top1 0.9115 macro F1 0.9093 (25.1 min)
+2026-12-10 20:14:55  step 8000/10000 loss 0.0839 mu 0.979 mask 0.941 pseudo_acc 0.929 lr 0.0136 EMA test top1 0.9128 macro F1 0.9106 (28.7 min)
+2026-12-10 20:18:29  step 9000/10000 loss 0.0704 mu 0.982 mask 0.939 pseudo_acc 0.924 lr 0.0098 EMA test top1 0.9146 macro F1 0.9127 (32.2 min)
+2026-12-10 20:22:04  step 10000/10000 loss 0.0843 mu 0.984 mask 0.956 pseudo_acc 0.931 lr 0.0059 EMA test top1 0.9175 macro F1 0.9155 (35.8 min)
+2026-12-10 20:22:05  final EMA test top1 0.9175 macro F1 0.9155 | online top1 0.9172 macro F1 0.9155
+2026-12-10 20:22:05  DONE cls_p10_softmatch_scratch

@@ -12,7 +12,7 @@ splits, backbone and evaluation code; each new method also has a repository of i
 | Track | Methods | Protocol | Status |
 | --- | --- | --- | --- |
 | G - graph / classical on frozen SSL features | Label Propagation, Label Spreading, GCN, Co-Training, Tri-Training, SS-GMM EM, Seeded K-Means | 5 feature sets x 1 / 5 / 10 % labels x 3 seeds, CPU | done |
-| C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | 5 of 7 done, the rest running |
+| C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | done |
 | S - self-supervised pre-training | MoCo v2+, SwAV, DenseCL, DINO with the collapse fixes | 50 epochs, kNN / probe (one run per method) | running |
 | D - semi-supervised detection | Dense Teacher style, Soft Teacher style (CenterNet) | FL36, 10 % labels, Barlow Twins init, 30 epochs (one run per mode) | running |
 
@@ -21,7 +21,7 @@ Track G repositories: [SemiSL_Graph_LabelPropagation](https://github.com/Statera
 [SemiSL_MultiView_CoTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_CoTraining),
 [SemiSL_MultiView_TriTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_TriTraining),
 [SemiSL_Generative_GMM_EM](https://github.com/Statera-Workshop/SemiSL_Generative_GMM_EM) (SS-GMM EM, Seeded K-Means).
-Track C repositories: [SemiSL_Consistency_PiModel](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel), [SemiSL_Consistency_VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT), [SemiSL_Consistency_UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA), [SemiSL_Hybrid_MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch), [SemiSL_Hybrid_ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch).
+Track C repositories: [SemiSL_Consistency_PiModel](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel), [SemiSL_Consistency_VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT), [SemiSL_Consistency_UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA), [SemiSL_Consistency_FreeMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_FreeMatch), [SemiSL_Consistency_SoftMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_SoftMatch), [SemiSL_Hybrid_MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch), [SemiSL_Hybrid_ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch).
 The repositories of tracks S and D are added when their runs are finished.
 
 ## Track G results (Crop36 test top-1)
@@ -89,8 +89,8 @@ hyper-parameters from USB (details in `code/semisl_cls.py`). Wave 3 records the 
 | [Pi-Model](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel) | 0.898 | 0.873 | 0.897 | 7 |
 | [VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT) | 0.903 | 0.899 | 0.901 | 11 |
 | [UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA) | 0.918 | 0.921 | 0.915 | 64 |
-| FreeMatch | running | | | |
-| SoftMatch | running | | | |
+| [FreeMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_FreeMatch) | 0.918 | 0.917 | 0.917 | 36 |
+| [SoftMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_SoftMatch) | 0.917 | 0.917 | 0.916 | 36 |
 | [MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch) | 0.919 | 0.915 | 0.916 | 10 |
 | [ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch) | 0.928 | 0.928 | 0.927 | 19 |
 | Wave 2 supervised (labeled only) | - | 0.873 | - | - |
