@@ -1,0 +1,38 @@
+2026-12-11 18:47:06  start det3_p10_barlow200_dense: ratio p10 (root ~/SSL_Wave2/roots/p10/datasets/FashionLetters36), labeled samples 4100 (410 images), unlabeled images 3686, test 1024, init ~/SSL_Wave1b/runs/ssl_barlow/backbone_e200.pth, epochs 30, updates 15390 (burn-in 4617), tau 0.3, tau_lo 0.1, lam 1.0, ema 0.999, mode dense, device cuda
+2026-12-11 18:48:38  epoch 1/30 update 513/15390 sup 17.9035 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (1.5 min)
+2026-12-11 18:50:10  epoch 2/30 update 1026/15390 sup 2.7916 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (3.1 min)
+2026-12-11 18:51:42  epoch 3/30 update 1539/15390 sup 2.4611 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (4.6 min)
+2026-12-11 18:53:14  epoch 4/30 update 2052/15390 sup 2.3153 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (6.1 min)
+2026-12-11 18:54:47  epoch 5/30 update 2565/15390 sup 2.2501 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (7.7 min)
+2026-12-11 18:56:19  epoch 6/30 update 3078/15390 sup 2.0912 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (9.2 min)
+2026-12-11 18:57:51  epoch 7/30 update 3591/15390 sup 1.9092 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (10.7 min)
+2026-12-11 18:59:23  epoch 8/30 update 4104/15390 sup 1.8036 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (12.3 min)
+2026-12-11 19:00:55  burn-in done at update 4617: teacher = student, semi-supervised training starts
+2026-12-11 19:00:55  epoch 9/30 update 4617/15390 sup 1.7019 unsup 0.0000 pseudo/img 0.00 pseudo precision 0.000 recall 0.000 (13.8 min)
+2026-12-11 19:04:14  epoch 10/30 update 5130/15390 sup 1.5720 unsup 0.6083 pseudo/img 1.93 pseudo precision 0.288 recall 0.091 dense fg score 0.036 (17.1 min)
+2026-12-11 19:04:33  eval epoch 10: teacher test mAP50 0.0745
+2026-12-11 19:07:52  epoch 11/30 update 5643/15390 sup 1.4391 unsup 0.5019 pseudo/img 1.98 pseudo precision 0.330 recall 0.108 dense fg score 0.037 (20.8 min)
+2026-12-11 19:11:11  epoch 12/30 update 6156/15390 sup 1.3304 unsup 0.4592 pseudo/img 2.20 pseudo precision 0.371 recall 0.134 dense fg score 0.039 (24.1 min)
+2026-12-11 19:14:30  epoch 13/30 update 6669/15390 sup 1.2407 unsup 0.4379 pseudo/img 2.64 pseudo precision 0.404 recall 0.176 dense fg score 0.040 (27.4 min)
+2026-12-11 19:17:50  epoch 14/30 update 7182/15390 sup 1.1517 unsup 0.4185 pseudo/img 3.24 pseudo precision 0.431 recall 0.230 dense fg score 0.041 (30.7 min)
+2026-12-11 19:21:09  epoch 15/30 update 7695/15390 sup 1.0710 unsup 0.4079 pseudo/img 3.86 pseudo precision 0.439 recall 0.279 dense fg score 0.042 (34.0 min)
+2026-12-11 19:21:27  eval epoch 15: teacher test mAP50 0.2830
+2026-12-11 19:24:46  epoch 16/30 update 8208/15390 sup 1.0069 unsup 0.3940 pseudo/img 4.50 pseudo precision 0.460 recall 0.340 dense fg score 0.043 (37.7 min)
+2026-12-11 19:28:06  epoch 17/30 update 8721/15390 sup 0.9314 unsup 0.3789 pseudo/img 4.99 pseudo precision 0.483 recall 0.397 dense fg score 0.045 (41.0 min)
+2026-12-11 19:31:25  epoch 18/30 update 9234/15390 sup 0.8782 unsup 0.3694 pseudo/img 5.46 pseudo precision 0.512 recall 0.458 dense fg score 0.046 (44.3 min)
+2026-12-11 19:34:44  epoch 19/30 update 9747/15390 sup 0.8122 unsup 0.3612 pseudo/img 5.69 pseudo precision 0.538 recall 0.505 dense fg score 0.048 (47.6 min)
+2026-12-11 19:38:04  epoch 20/30 update 10260/15390 sup 0.7587 unsup 0.3608 pseudo/img 5.86 pseudo precision 0.555 recall 0.536 dense fg score 0.049 (51.0 min)
+2026-12-11 19:38:22  eval epoch 20: teacher test mAP50 0.5040
+2026-12-11 19:41:41  epoch 21/30 update 10773/15390 sup 0.7224 unsup 0.3542 pseudo/img 6.01 pseudo precision 0.565 recall 0.557 dense fg score 0.051 (54.6 min)
+2026-12-11 19:45:01  epoch 22/30 update 11286/15390 sup 0.6771 unsup 0.3504 pseudo/img 6.07 pseudo precision 0.587 recall 0.585 dense fg score 0.052 (57.9 min)
+2026-12-11 19:48:20  epoch 23/30 update 11799/15390 sup 0.6310 unsup 0.3506 pseudo/img 6.07 pseudo precision 0.599 recall 0.601 dense fg score 0.054 (61.2 min)
+2026-12-11 19:51:39  epoch 24/30 update 12312/15390 sup 0.5847 unsup 0.3458 pseudo/img 6.11 pseudo precision 0.613 recall 0.619 dense fg score 0.055 (64.6 min)
+2026-12-11 19:54:59  epoch 25/30 update 12825/15390 sup 0.5681 unsup 0.3471 pseudo/img 6.14 pseudo precision 0.628 recall 0.632 dense fg score 0.057 (67.9 min)
+2026-12-11 19:55:17  eval epoch 25: teacher test mAP50 0.6202
+2026-12-11 19:58:36  epoch 26/30 update 13338/15390 sup 0.5200 unsup 0.3492 pseudo/img 6.16 pseudo precision 0.639 recall 0.648 dense fg score 0.058 (71.5 min)
+2026-12-11 20:01:56  epoch 27/30 update 13851/15390 sup 0.5017 unsup 0.3447 pseudo/img 6.16 pseudo precision 0.652 recall 0.662 dense fg score 0.060 (74.8 min)
+2026-12-11 20:05:15  epoch 28/30 update 14364/15390 sup 0.4724 unsup 0.3393 pseudo/img 6.16 pseudo precision 0.659 recall 0.668 dense fg score 0.062 (78.2 min)
+2026-12-11 20:08:35  epoch 29/30 update 14877/15390 sup 0.4450 unsup 0.3521 pseudo/img 6.17 pseudo precision 0.669 recall 0.679 dense fg score 0.063 (81.5 min)
+2026-12-11 20:11:54  epoch 30/30 update 15390/15390 sup 0.4166 unsup 0.3419 pseudo/img 6.17 pseudo precision 0.679 recall 0.689 dense fg score 0.064 (84.8 min)
+2026-12-11 20:12:31  final test mAP50 teacher 0.7031 student 0.6985
+2026-12-11 20:12:31  DONE det3_p10_barlow200_dense

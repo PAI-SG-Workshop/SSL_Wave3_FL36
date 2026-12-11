@@ -1,0 +1,104 @@
+2026-12-10 21:00:57  start densecl: epochs 50, steps/epoch 128, batch 256, recipe {'lr': 0.3, 'wd': 0.0001, 'aug': 'symmetric_weak', 'tau': 0.99, 'optimizer': 'sgd'}, aug [(0.08, 0.4, 0.4, 0.8, 0.5, 0.0), (0.08, 0.4, 0.4, 0.8, 0.5, 0.0)], workers 8
+2026-12-10 21:01:15  diag epoch 1: densecl global 8.1172 dense 4.9593
+2026-12-10 21:01:15  epoch 1/50 loss 8.0000 lr 0.0298 collapse 0.38 tau 0.99001 time 0.3 min (1875 samples/s) gpu[T,MHz,W,MiB] 78, 2400, 93.39, 3069
+2026-12-10 21:01:31  diag epoch 2: densecl global 7.5417 dense 5.2225
+2026-12-10 21:01:31  epoch 2/50 loss 6.5985 lr 0.0598 collapse 0.34 tau 0.99004 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 78, 2430, 96.08, 3069
+2026-12-10 21:01:48  diag epoch 3: densecl global 7.7561 dense 5.1912
+2026-12-10 21:01:48  epoch 3/50 loss 6.6002 lr 0.0898 collapse 0.35 tau 0.99009 time 0.3 min (2023 samples/s) gpu[T,MHz,W,MiB] 79, 2460, 94.66, 3069
+2026-12-10 21:02:04  diag epoch 4: densecl global 7.7531 dense 4.9861
+2026-12-10 21:02:04  epoch 4/50 loss 6.5347 lr 0.1198 collapse 0.36 tau 0.99016 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 79, 2385, 93.75, 3069
+2026-12-10 21:02:21  diag epoch 5: densecl global 7.7540 dense 4.9077
+2026-12-10 21:02:21  epoch 5/50 loss 6.4556 lr 0.1498 collapse 0.38 tau 0.99024 time 0.3 min (2019 samples/s) gpu[T,MHz,W,MiB] 79, 2445, 93.22, 3069
+2026-12-10 21:02:25  gate kNN top1 0.7249  (random init None)
+2026-12-10 21:02:41  diag epoch 6: densecl global 7.8314 dense 4.9249
+2026-12-10 21:02:41  epoch 6/50 loss 6.4335 lr 0.1798 collapse 0.41 tau 0.99035 time 0.3 min (2024 samples/s) gpu[T,MHz,W,MiB] 79, 2355, 94.54, 3061
+2026-12-10 21:02:58  diag epoch 7: densecl global 7.8229 dense 4.9562
+2026-12-10 21:02:58  epoch 7/50 loss 6.4277 lr 0.2098 collapse 0.42 tau 0.99047 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 79, 2370, 94.50, 3061
+2026-12-10 21:03:15  diag epoch 8: densecl global 7.8935 dense 4.9858
+2026-12-10 21:03:15  epoch 8/50 loss 6.4233 lr 0.2398 collapse 0.45 tau 0.99062 time 0.3 min (2019 samples/s) gpu[T,MHz,W,MiB] 78, 2415, 92.32, 3061
+2026-12-10 21:03:31  diag epoch 9: densecl global 7.8404 dense 5.0198
+2026-12-10 21:03:31  epoch 9/50 loss 6.4246 lr 0.2698 collapse 0.46 tau 0.99078 time 0.3 min (2019 samples/s) gpu[T,MHz,W,MiB] 75, 2325, 92.22, 3061
+2026-12-10 21:03:48  diag epoch 10: densecl global 7.8579 dense 5.0057
+2026-12-10 21:03:48  epoch 10/50 loss 6.4420 lr 0.2998 collapse 0.47 tau 0.99095 time 0.3 min (2012 samples/s) gpu[T,MHz,W,MiB] 79, 2415, 94.62, 3061
+2026-12-10 21:04:05  diag epoch 11: densecl global 7.9021 dense 5.0213
+2026-12-10 21:04:05  epoch 11/50 loss 6.4403 lr 0.2995 collapse 0.48 tau 0.99115 time 0.3 min (2012 samples/s) gpu[T,MHz,W,MiB] 80, 2325, 93.79, 3061
+2026-12-10 21:04:21  diag epoch 12: densecl global 7.9204 dense 5.0211
+2026-12-10 21:04:21  epoch 12/50 loss 6.4469 lr 0.2982 collapse 0.49 tau 0.99135 time 0.3 min (2022 samples/s) gpu[T,MHz,W,MiB] 80, 2445, 93.76, 3061
+2026-12-10 21:04:38  diag epoch 13: densecl global 7.9814 dense 5.0368
+2026-12-10 21:04:38  epoch 13/50 loss 6.4719 lr 0.2959 collapse 0.50 tau 0.99158 time 0.3 min (2023 samples/s) gpu[T,MHz,W,MiB] 75, 2355, 95.17, 3061
+2026-12-10 21:04:54  diag epoch 14: densecl global 7.9507 dense 5.0349
+2026-12-10 21:04:54  epoch 14/50 loss 6.4848 lr 0.2927 collapse 0.51 tau 0.99181 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 76, 2340, 94.24, 3061
+2026-12-10 21:05:11  diag epoch 15: densecl global 7.9981 dense 5.0471
+2026-12-10 21:05:11  epoch 15/50 loss 6.5060 lr 0.2886 collapse 0.50 tau 0.99206 time 0.3 min (2020 samples/s) gpu[T,MHz,W,MiB] 76, 2340, 93.04, 3061
+2026-12-10 21:05:27  diag epoch 16: densecl global 8.0349 dense 5.0932
+2026-12-10 21:05:28  epoch 16/50 loss 6.5215 lr 0.2837 collapse 0.50 tau 0.99232 time 0.3 min (2022 samples/s) gpu[T,MHz,W,MiB] 74, 2430, 93.73, 3061
+2026-12-10 21:05:44  diag epoch 17: densecl global 8.0917 dense 5.0777
+2026-12-10 21:05:44  epoch 17/50 loss 6.5393 lr 0.2779 collapse 0.52 tau 0.99259 time 0.3 min (2025 samples/s) gpu[T,MHz,W,MiB] 78, 2415, 94.74, 3061
+2026-12-10 21:06:01  diag epoch 18: densecl global 7.9761 dense 5.1206
+2026-12-10 21:06:01  epoch 18/50 loss 6.5523 lr 0.2714 collapse 0.53 tau 0.99287 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 78, 2460, 93.34, 3061
+2026-12-10 21:06:17  diag epoch 19: densecl global 8.0259 dense 5.0895
+2026-12-10 21:06:17  epoch 19/50 loss 6.5741 lr 0.2641 collapse 0.52 tau 0.99316 time 0.3 min (2026 samples/s) gpu[T,MHz,W,MiB] 79, 2445, 95.31, 3061
+2026-12-10 21:06:34  diag epoch 20: densecl global 8.2443 dense 5.1060
+2026-12-10 21:06:34  epoch 20/50 loss 6.5895 lr 0.2561 collapse 0.53 tau 0.99345 time 0.3 min (2024 samples/s) gpu[T,MHz,W,MiB] 76, 2445, 94.88, 3061
+2026-12-10 21:06:50  diag epoch 21: densecl global 8.0790 dense 5.0908
+2026-12-10 21:06:50  epoch 21/50 loss 6.6077 lr 0.2475 collapse 0.53 tau 0.99375 time 0.3 min (2023 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 92.51, 3061
+2026-12-10 21:07:07  diag epoch 22: densecl global 7.9495 dense 4.9522
+2026-12-10 21:07:07  epoch 22/50 loss 6.5832 lr 0.2382 collapse 0.53 tau 0.99406 time 0.3 min (2026 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 93.78, 3061
+2026-12-10 21:07:24  diag epoch 23: densecl global 8.1298 dense 5.1771
+2026-12-10 21:07:24  epoch 23/50 loss 6.6131 lr 0.2285 collapse 0.54 tau 0.99437 time 0.3 min (2021 samples/s) gpu[T,MHz,W,MiB] 79, 2445, 95.63, 3061
+2026-12-10 21:07:40  diag epoch 24: densecl global 8.1967 dense 4.8702
+2026-12-10 21:07:40  epoch 24/50 loss 6.6780 lr 0.2182 collapse 0.55 tau 0.99468 time 0.3 min (2022 samples/s) gpu[T,MHz,W,MiB] 79, 2355, 94.91, 3061
+2026-12-10 21:07:57  diag epoch 25: densecl global 8.3443 dense 4.7614
+2026-12-10 21:07:57  epoch 25/50 loss 6.5239 lr 0.2075 collapse 0.54 tau 0.99500 time 0.3 min (2027 samples/s) gpu[T,MHz,W,MiB] 78, 2295, 92.15, 3061
+2026-12-10 21:08:13  diag epoch 26: densecl global 8.4144 dense 5.4506
+2026-12-10 21:08:13  epoch 26/50 loss 6.6876 lr 0.1964 collapse 0.54 tau 0.99531 time 0.3 min (2029 samples/s) gpu[T,MHz,W,MiB] 76, 2445, 95.88, 3061
+2026-12-10 21:08:30  diag epoch 27: densecl global 8.3674 dense 4.7449
+2026-12-10 21:08:30  epoch 27/50 loss 6.5993 lr 0.1851 collapse 0.55 tau 0.99562 time 0.3 min (2015 samples/s) gpu[T,MHz,W,MiB] 79, 2445, 92.89, 5094
+2026-12-10 21:08:46  diag epoch 28: densecl global 8.1913 dense 4.5115
+2026-12-10 21:08:46  epoch 28/50 loss 6.5754 lr 0.1736 collapse 0.55 tau 0.99593 time 0.3 min (2019 samples/s) gpu[T,MHz,W,MiB] 76, 2370, 94.19, 5094
+2026-12-10 21:09:03  diag epoch 29: densecl global 8.3532 dense 5.6870
+2026-12-10 21:09:03  epoch 29/50 loss 6.7926 lr 0.1619 collapse 0.55 tau 0.99624 time 0.3 min (2003 samples/s) gpu[T,MHz,W,MiB] 76, 2355, 99.00, 5094
+2026-12-10 21:09:23  diag epoch 30: densecl global 8.3501 dense 4.7078
+2026-12-10 21:09:23  epoch 30/50 loss 6.7106 lr 0.1501 collapse 0.56 tau 0.99654 time 0.3 min (1650 samples/s) gpu[T,MHz,W,MiB] 79, 2490, 98.74, 6348
+2026-12-10 21:09:54  diag epoch 31: densecl global 8.4843 dense 4.4926
+2026-12-10 21:09:54  epoch 31/50 loss 6.5368 lr 0.1383 collapse 0.56 tau 0.99684 time 0.5 min (1077 samples/s) gpu[T,MHz,W,MiB] 78, 2520, 94.50, 6348
+2026-12-10 21:10:25  diag epoch 32: densecl global 8.4397 dense 6.0095
+2026-12-10 21:10:25  epoch 32/50 loss 6.7838 lr 0.1266 collapse 0.55 tau 0.99713 time 0.5 min (1090 samples/s) gpu[T,MHz,W,MiB] 76, 2505, 92.75, 6348
+2026-12-10 21:10:55  diag epoch 33: densecl global 8.4206 dense 4.5736
+2026-12-10 21:10:55  epoch 33/50 loss 6.8787 lr 0.1151 collapse 0.56 tau 0.99741 time 0.5 min (1085 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 92.11, 6348
+2026-12-10 21:11:26  diag epoch 34: densecl global 8.4463 dense 4.7294
+2026-12-10 21:11:26  epoch 34/50 loss 6.6019 lr 0.1037 collapse 0.57 tau 0.99768 time 0.5 min (1084 samples/s) gpu[T,MHz,W,MiB] 74, 2520, 93.77, 6348
+2026-12-10 21:11:57  diag epoch 35: densecl global 8.3354 dense 5.7712
+2026-12-10 21:11:57  epoch 35/50 loss 6.7035 lr 0.0927 collapse 0.57 tau 0.99794 time 0.5 min (1079 samples/s) gpu[T,MHz,W,MiB] 76, 2520, 93.56, 6348
+2026-12-10 21:12:27  diag epoch 36: densecl global 8.5268 dense 5.1417
+2026-12-10 21:12:27  epoch 36/50 loss 7.2217 lr 0.0820 collapse 0.56 tau 0.99819 time 0.5 min (1082 samples/s) gpu[T,MHz,W,MiB] 74, 2520, 93.39, 6348
+2026-12-10 21:12:58  diag epoch 37: densecl global 8.3010 dense 4.7768
+2026-12-10 21:12:58  epoch 37/50 loss 6.6440 lr 0.0717 collapse 0.57 tau 0.99842 time 0.5 min (1084 samples/s) gpu[T,MHz,W,MiB] 75, 2520, 94.86, 6348
+2026-12-10 21:13:28  diag epoch 38: densecl global 8.5490 dense 5.0754
+2026-12-10 21:13:29  epoch 38/50 loss 6.6766 lr 0.0619 collapse 0.57 tau 0.99864 time 0.5 min (1083 samples/s) gpu[T,MHz,W,MiB] 73, 2520, 92.36, 6348
+2026-12-10 21:13:59  diag epoch 39: densecl global 8.4968 dense 6.5773
+2026-12-10 21:13:59  epoch 39/50 loss 7.1915 lr 0.0527 collapse 0.57 tau 0.99885 time 0.5 min (1084 samples/s) gpu[T,MHz,W,MiB] 74, 2520, 91.58, 6348
+2026-12-10 21:14:30  diag epoch 40: densecl global 8.4743 dense 5.4946
+2026-12-10 21:14:30  epoch 40/50 loss 7.2742 lr 0.0440 collapse 0.56 tau 0.99904 time 0.5 min (1082 samples/s) gpu[T,MHz,W,MiB] 77, 2475, 92.84, 6348
+2026-12-10 21:15:00  diag epoch 41: densecl global 8.4763 dense 5.4841
+2026-12-10 21:15:01  epoch 41/50 loss 6.9814 lr 0.0360 collapse 0.57 tau 0.99922 time 0.5 min (1081 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 93.90, 6348
+2026-12-10 21:15:31  diag epoch 42: densecl global 8.5048 dense 5.9057
+2026-12-10 21:15:31  epoch 42/50 loss 7.0664 lr 0.0287 collapse 0.56 tau 0.99938 time 0.5 min (1080 samples/s) gpu[T,MHz,W,MiB] 75, 2520, 91.77, 6348
+2026-12-10 21:16:02  diag epoch 43: densecl global 8.5614 dense 6.5985
+2026-12-10 21:16:02  epoch 43/50 loss 7.3724 lr 0.0222 collapse 0.56 tau 0.99952 time 0.5 min (1081 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 92.75, 6348
+2026-12-10 21:16:33  diag epoch 44: densecl global 8.5322 dense 6.8631
+2026-12-10 21:16:33  epoch 44/50 loss 7.6194 lr 0.0164 collapse 0.56 tau 0.99965 time 0.5 min (1080 samples/s) gpu[T,MHz,W,MiB] 75, 2520, 93.42, 6348
+2026-12-10 21:17:03  diag epoch 45: densecl global 8.3642 dense 6.9705
+2026-12-10 21:17:04  epoch 45/50 loss 7.6997 lr 0.0115 collapse 0.57 tau 0.99975 time 0.5 min (1076 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 89.61, 6348
+2026-12-10 21:17:34  diag epoch 46: densecl global 8.4266 dense 6.9884
+2026-12-10 21:17:34  epoch 46/50 loss 7.7439 lr 0.0074 collapse 0.57 tau 0.99984 time 0.5 min (1081 samples/s) gpu[T,MHz,W,MiB] 78, 2520, 95.11, 6348
+2026-12-10 21:18:05  diag epoch 47: densecl global 8.4714 dense 7.0176
+2026-12-10 21:18:05  epoch 47/50 loss 7.7557 lr 0.0042 collapse 0.56 tau 0.99991 time 0.5 min (1078 samples/s) gpu[T,MHz,W,MiB] 76, 2520, 93.45, 6348
+2026-12-10 21:18:36  diag epoch 48: densecl global 8.6298 dense 7.0195
+2026-12-10 21:18:36  epoch 48/50 loss 7.7510 lr 0.0019 collapse 0.56 tau 0.99996 time 0.5 min (1080 samples/s) gpu[T,MHz,W,MiB] 75, 2505, 91.85, 6348
+2026-12-10 21:19:06  diag epoch 49: densecl global 8.2717 dense 6.9679
+2026-12-10 21:19:07  epoch 49/50 loss 7.7449 lr 0.0005 collapse 0.56 tau 0.99999 time 0.5 min (1081 samples/s) gpu[T,MHz,W,MiB] 78, 2520, 93.69, 6348
+2026-12-10 21:19:37  diag epoch 50: densecl global 8.3810 dense 6.9794
+2026-12-10 21:19:37  epoch 50/50 loss 7.7405 lr 0.0000 collapse 0.56 tau 1.00000 time 0.5 min (1081 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 93.24, 6348
+2026-12-10 21:19:46  final kNN 0.7315 probe top1 0.8667 macro F1 0.8644
+2026-12-10 21:19:46  DONE densecl

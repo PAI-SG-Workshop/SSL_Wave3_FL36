@@ -13,8 +13,8 @@ splits, backbone and evaluation code; each new method also has a repository of i
 | --- | --- | --- | --- |
 | G - graph / classical on frozen SSL features | Label Propagation, Label Spreading, GCN, Co-Training, Tri-Training, SS-GMM EM, Seeded K-Means | 5 feature sets x 1 / 5 / 10 % labels x 3 seeds, CPU | done |
 | C - semi-supervised classification | Pi-Model, VAT, UDA, MixMatch, ReMixMatch, FreeMatch, SoftMatch | Crop36, 10 % labels, from scratch, 10k steps (one run per method) | done |
-| S - self-supervised pre-training | MoCo v2+, SwAV, DenseCL, DINO with the collapse fixes | 50 epochs, kNN / probe (one run per method) | running |
-| D - semi-supervised detection | Dense Teacher style, Soft Teacher style (CenterNet) | FL36, 10 % labels, Barlow Twins init, 30 epochs (one run per mode) | running |
+| S - self-supervised pre-training | MoCo v2+, SwAV, DenseCL, DINO with the collapse fixes | 50 epochs, kNN / probe (one run per method) | done |
+| D - semi-supervised detection | Dense Teacher style, Soft Teacher style (CenterNet) | FL36, 10 % labels, Barlow Twins init, 30 epochs (one run per mode) | done |
 
 Track G repositories: [SemiSL_Graph_LabelPropagation](https://github.com/Statera-Workshop/SemiSL_Graph_LabelPropagation)
 (LP, LS), [SemiSL_Graph_GCN](https://github.com/Statera-Workshop/SemiSL_Graph_GCN),
@@ -22,7 +22,8 @@ Track G repositories: [SemiSL_Graph_LabelPropagation](https://github.com/Statera
 [SemiSL_MultiView_TriTraining](https://github.com/Statera-Workshop/SemiSL_MultiView_TriTraining),
 [SemiSL_Generative_GMM_EM](https://github.com/Statera-Workshop/SemiSL_Generative_GMM_EM) (SS-GMM EM, Seeded K-Means).
 Track C repositories: [SemiSL_Consistency_PiModel](https://github.com/Statera-Workshop/SemiSL_Consistency_PiModel), [SemiSL_Consistency_VAT](https://github.com/Statera-Workshop/SemiSL_Consistency_VAT), [SemiSL_Consistency_UDA](https://github.com/Statera-Workshop/SemiSL_Consistency_UDA), [SemiSL_Consistency_FreeMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_FreeMatch), [SemiSL_Consistency_SoftMatch](https://github.com/Statera-Workshop/SemiSL_Consistency_SoftMatch), [SemiSL_Hybrid_MixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_MixMatch), [SemiSL_Hybrid_ReMixMatch](https://github.com/Statera-Workshop/SemiSL_Hybrid_ReMixMatch).
-The repositories of tracks S and D are added when their runs are finished.
+Track S repositories: [SSL_Contrastive_MoCo](https://github.com/Statera-Workshop/SSL_Contrastive_MoCo), [SSL_Clustering_SwAV](https://github.com/Statera-Workshop/SSL_Clustering_SwAV), [SSL_Dense_DenseCL](https://github.com/Statera-Workshop/SSL_Dense_DenseCL), [SSL_Distillation_DINO](https://github.com/Statera-Workshop/SSL_Distillation_DINO) (v1.1).
+Track D repositories: [SemiSL_Detection_DenseTeacher](https://github.com/Statera-Workshop/SemiSL_Detection_DenseTeacher), [SemiSL_Detection_SoftTeacher](https://github.com/Statera-Workshop/SemiSL_Detection_SoftTeacher).
 
 ## Track G results (Crop36 test top-1)
 
@@ -100,6 +101,50 @@ hyper-parameters from USB (details in `code/semisl_cls.py`). Wave 3 records the 
 One run per method: these numbers show that each method works in this setting; they are not a ranking. Minutes are
 wall-clock; the UDA run shared the GPU with another job for most of its time. Per-run files: `results/cls/` (result JSON with the EMA curve and the
 pseudo-label diagnostics, log).
+
+## Track S results (Crop36, after 50 epochs of SSL on FL36)
+
+Same data, views, batch, schedule, evaluation code and seed as the Wave 1 runs in
+[SSL_Wave1_FL36](https://github.com/Statera-Workshop/SSL_Wave1_FL36); recipes from the solo-learn CIFAR configs
+(DenseCL from the paper). kNN (k 20) and linear probe after BN re-estimation on the train crops (`code/final_eval.py`).
+
+| Backbone (50 epochs) | Crop36 kNN (BN re-est.) | linear probe top-1 | probe macro F1 | training hours |
+| --- | --- | --- | --- | --- |
+| [MoCo v2+](https://github.com/Statera-Workshop/SSL_Contrastive_MoCo) | 0.799 | 0.878 | 0.876 | 0.35 |
+| [SwAV](https://github.com/Statera-Workshop/SSL_Clustering_SwAV) | 0.710 | 0.857 | 0.855 | 0.29 |
+| [DenseCL](https://github.com/Statera-Workshop/SSL_Dense_DenseCL) | 0.757 | 0.862 | 0.860 | 0.31 |
+| [DINO with the Wave 3 fixes](https://github.com/Statera-Workshop/SSL_Distillation_DINO) | 0.706 | 0.762 | 0.761 | 0.35 |
+| Wave 1 random init | 0.642 | 0.605 | - | - |
+| Wave 1 SimCLR | 0.844 | 0.890 | - | - |
+| Wave 1 VICReg | 0.871 | 0.905 | - | - |
+| Wave 1 Barlow Twins | 0.867 | 0.896 | - | - |
+| Wave 1 DINO (collapsed) | 0.708 | 0.754 | - | - |
+
+One run per method: the numbers show that each method trains in this setting, not a ranking. MoCo v2+ is the
+highest of the four (kNN 0.799, probe 0.878) but below SimCLR, VICReg and Barlow Twins; SwAV and DenseCL are lower
+on kNN (0.710, 0.757), while their probes (0.857, 0.862) are within 0.035 of SimCLR's 0.890. DINO with the Wave 3 fixes (fewer prototypes, teacher-temperature warm-up, gradient clipping) still collapses
+to a near-uniform teacher output (details in [SSL_Distillation_DINO](https://github.com/Statera-Workshop/SSL_Distillation_DINO) v1.1).
+Per-run files: `results/ssl/`.
+
+## Track D results (FL36 test mAP50)
+
+CenterNet ResNet-18 from Barlow Twins 200 epochs, 10 % labeled images (410), the other train images unlabeled; same
+updates, burn-in, EMA, pseudo threshold and evaluation as the Wave 2 Unbiased-Teacher-style runs in
+[SemiSL_Detection_UnbiasedTeacher](https://github.com/Statera-Workshop/SemiSL_Detection_UnbiasedTeacher); only the
+unsupervised loss differs (`code/semisl_det_v3.py --mode dense / soft`).
+
+| Run (FL36, 10 % labels, Barlow Twins 200 init) | teacher mAP50 | student mAP50 | pseudo boxes / image | pseudo precision | pseudo recall | minutes |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Dense Teacher style](https://github.com/Statera-Workshop/SemiSL_Detection_DenseTeacher), 30 epochs, burn-in 30 % | 0.703 | 0.699 | 6.17 | 0.679 | 0.689 | 85 |
+| [Soft Teacher style](https://github.com/Statera-Workshop/SemiSL_Detection_SoftTeacher), 30 epochs, burn-in 30 % | 0.788 | 0.784 | 6.18 | 0.763 | 0.776 | 87 |
+| Wave 2 labeled only, 30 epochs | 0.771 | - | - | - | - | - |
+| Wave 2 Unbiased Teacher style (v2), 30 epochs, burn-in 30 % | 0.778 | - | - | - | - | - |
+| Wave 2 Unbiased Teacher style (v2), 90 epochs, burn-in 60 % | 0.821 | - | - | - | - | - |
+
+One run per mode. The Soft Teacher style weighting is 0.010 above the Wave 2 Unbiased-Teacher-style run of the
+same budget (repeated Wave 2 runs differed by up to 0.008, so this is not yet a confirmed gain); the Dense Teacher
+style distillation is 0.068 below the labeled-only baseline at 30 epochs. Per-run files: `results/det/` (pseudo-label
+precision / recall against the unlabeled ground truth are logged, never trained on).
 
 ## Code
 

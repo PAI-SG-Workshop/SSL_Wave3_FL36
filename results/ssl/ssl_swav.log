@@ -1,0 +1,104 @@
+2026-12-10 20:43:17  start swav: epochs 50, steps/epoch 128, batch 256, recipe {'lr': 0.6, 'wd': 1e-06, 'aug': 'symmetric'}, aug [(0.08, 0.8, 0.8, 0.8, 0.5, 0.0), (0.08, 0.8, 0.8, 0.8, 0.5, 0.0)], workers 8
+2026-12-10 20:43:36  diag epoch 1: swav assignment entropy 7.329 (ln K 8.006), queue off
+2026-12-10 20:43:36  epoch 1/50 loss 7.9567 lr 0.0596 collapse 0.48 time 0.3 min (1651 samples/s) gpu[T,MHz,W,MiB] 77, 2340, 91.94, 2989
+2026-12-10 20:43:55  diag epoch 2: swav assignment entropy 7.312 (ln K 8.006), queue off
+2026-12-10 20:43:55  epoch 2/50 loss 7.8076 lr 0.1196 collapse 0.51 time 0.3 min (1752 samples/s) gpu[T,MHz,W,MiB] 78, 2340, 88.90, 2989
+2026-12-10 20:44:16  diag epoch 3: swav assignment entropy 7.740 (ln K 8.006), queue on
+2026-12-10 20:44:16  epoch 3/50 loss 7.9137 lr 0.1796 collapse 0.57 time 0.3 min (1580 samples/s) gpu[T,MHz,W,MiB] 78, 2415, 90.53, 2989
+2026-12-10 20:44:37  diag epoch 4: swav assignment entropy 7.572 (ln K 8.006), queue on
+2026-12-10 20:44:37  epoch 4/50 loss 7.8883 lr 0.2395 collapse 0.54 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 79, 2355, 89.77, 2989
+2026-12-10 20:44:58  diag epoch 5: swav assignment entropy 7.499 (ln K 8.006), queue on
+2026-12-10 20:44:58  epoch 5/50 loss 7.8656 lr 0.2995 collapse 0.56 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 79, 2235, 90.27, 2989
+2026-12-10 20:45:02  gate kNN top1 0.7394  (random init None)
+2026-12-10 20:45:23  diag epoch 6: swav assignment entropy 7.383 (ln K 8.006), queue on
+2026-12-10 20:45:23  epoch 6/50 loss 7.8171 lr 0.3595 collapse 0.60 time 0.3 min (1576 samples/s) gpu[T,MHz,W,MiB] 78, 2385, 89.76, 3083
+2026-12-10 20:45:44  diag epoch 7: swav assignment entropy 7.336 (ln K 8.006), queue on
+2026-12-10 20:45:44  epoch 7/50 loss 7.7729 lr 0.4195 collapse 0.59 time 0.3 min (1573 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 89.70, 3083
+2026-12-10 20:46:04  diag epoch 8: swav assignment entropy 7.320 (ln K 8.006), queue on
+2026-12-10 20:46:05  epoch 8/50 loss 7.7583 lr 0.4795 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 77, 2280, 88.28, 3083
+2026-12-10 20:46:25  diag epoch 9: swav assignment entropy 7.376 (ln K 8.006), queue on
+2026-12-10 20:46:26  epoch 9/50 loss 7.7647 lr 0.5395 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 75, 2340, 89.38, 3083
+2026-12-10 20:46:46  diag epoch 10: swav assignment entropy 7.381 (ln K 8.006), queue on
+2026-12-10 20:46:46  epoch 10/50 loss 7.7791 lr 0.5995 collapse 0.56 time 0.3 min (1580 samples/s) gpu[T,MHz,W,MiB] 74, 2310, 89.86, 3083
+2026-12-10 20:47:07  diag epoch 11: swav assignment entropy 7.271 (ln K 8.006), queue on
+2026-12-10 20:47:07  epoch 11/50 loss 7.7542 lr 0.5991 collapse 0.61 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 79, 2430, 89.87, 3083
+2026-12-10 20:47:28  diag epoch 12: swav assignment entropy 7.266 (ln K 8.006), queue on
+2026-12-10 20:47:28  epoch 12/50 loss 7.7430 lr 0.5963 collapse 0.62 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 79, 2310, 90.19, 3083
+2026-12-10 20:47:49  diag epoch 13: swav assignment entropy 7.210 (ln K 8.006), queue on
+2026-12-10 20:47:49  epoch 13/50 loss 7.7117 lr 0.5918 collapse 0.62 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 75, 2295, 89.76, 3083
+2026-12-10 20:48:10  diag epoch 14: swav assignment entropy 7.151 (ln K 8.006), queue on
+2026-12-10 20:48:10  epoch 14/50 loss 7.6990 lr 0.5854 collapse 0.62 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 74, 2295, 91.03, 3083
+2026-12-10 20:48:31  diag epoch 15: swav assignment entropy 7.149 (ln K 8.006), queue on
+2026-12-10 20:48:31  epoch 15/50 loss 7.6916 lr 0.5772 collapse 0.61 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 77, 2280, 88.82, 3083
+2026-12-10 20:48:52  diag epoch 16: swav assignment entropy 7.120 (ln K 8.006), queue on
+2026-12-10 20:48:52  epoch 16/50 loss 7.6980 lr 0.5674 collapse 0.61 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 78, 2430, 91.61, 3083
+2026-12-10 20:49:13  diag epoch 17: swav assignment entropy 7.135 (ln K 8.006), queue on
+2026-12-10 20:49:13  epoch 17/50 loss 7.6862 lr 0.5559 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 78, 2325, 87.58, 3083
+2026-12-10 20:49:34  diag epoch 18: swav assignment entropy 7.181 (ln K 8.006), queue on
+2026-12-10 20:49:34  epoch 18/50 loss 7.6795 lr 0.5428 collapse 0.60 time 0.3 min (1572 samples/s) gpu[T,MHz,W,MiB] 79, 2310, 90.24, 3083
+2026-12-10 20:49:54  diag epoch 19: swav assignment entropy 7.069 (ln K 8.006), queue on
+2026-12-10 20:49:55  epoch 19/50 loss 7.6803 lr 0.5282 collapse 0.60 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 77, 2445, 90.83, 3083
+2026-12-10 20:50:15  diag epoch 20: swav assignment entropy 7.034 (ln K 8.006), queue on
+2026-12-10 20:50:15  epoch 20/50 loss 7.6381 lr 0.5123 collapse 0.60 time 0.3 min (1583 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 91.37, 3083
+2026-12-10 20:50:36  diag epoch 21: swav assignment entropy 6.971 (ln K 8.006), queue on
+2026-12-10 20:50:36  epoch 21/50 loss 7.6187 lr 0.4950 collapse 0.59 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 90.17, 3083
+2026-12-10 20:50:57  diag epoch 22: swav assignment entropy 6.999 (ln K 8.006), queue on
+2026-12-10 20:50:57  epoch 22/50 loss 7.6096 lr 0.4765 collapse 0.60 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 79, 2295, 91.27, 3083
+2026-12-10 20:51:18  diag epoch 23: swav assignment entropy 6.862 (ln K 8.006), queue on
+2026-12-10 20:51:18  epoch 23/50 loss 7.5707 lr 0.4569 collapse 0.59 time 0.3 min (1583 samples/s) gpu[T,MHz,W,MiB] 79, 2310, 91.03, 3083
+2026-12-10 20:51:39  diag epoch 24: swav assignment entropy 6.793 (ln K 8.006), queue on
+2026-12-10 20:51:39  epoch 24/50 loss 7.5297 lr 0.4364 collapse 0.59 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 79, 2370, 90.73, 3083
+2026-12-10 20:52:00  diag epoch 25: swav assignment entropy 6.731 (ln K 8.006), queue on
+2026-12-10 20:52:00  epoch 25/50 loss 7.5026 lr 0.4150 collapse 0.61 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 76, 2340, 91.50, 3083
+2026-12-10 20:52:21  diag epoch 26: swav assignment entropy 6.782 (ln K 8.006), queue on
+2026-12-10 20:52:21  epoch 26/50 loss 7.4830 lr 0.3929 collapse 0.61 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 78, 2310, 91.45, 3083
+2026-12-10 20:52:41  diag epoch 27: swav assignment entropy 6.712 (ln K 8.006), queue on
+2026-12-10 20:52:42  epoch 27/50 loss 7.4497 lr 0.3702 collapse 0.60 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 79, 2400, 91.97, 3083
+2026-12-10 20:53:02  diag epoch 28: swav assignment entropy 6.678 (ln K 8.006), queue on
+2026-12-10 20:53:02  epoch 28/50 loss 7.4260 lr 0.3471 collapse 0.60 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 77, 2355, 90.53, 3083
+2026-12-10 20:53:23  diag epoch 29: swav assignment entropy 6.595 (ln K 8.006), queue on
+2026-12-10 20:53:23  epoch 29/50 loss 7.4022 lr 0.3237 collapse 0.62 time 0.3 min (1580 samples/s) gpu[T,MHz,W,MiB] 78, 2400, 91.59, 3083
+2026-12-10 20:53:44  diag epoch 30: swav assignment entropy 6.546 (ln K 8.006), queue on
+2026-12-10 20:53:44  epoch 30/50 loss 7.3881 lr 0.3002 collapse 0.61 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 77, 2370, 91.06, 3083
+2026-12-10 20:54:05  diag epoch 31: swav assignment entropy 6.539 (ln K 8.006), queue on
+2026-12-10 20:54:05  epoch 31/50 loss 7.3582 lr 0.2766 collapse 0.61 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 78, 2415, 92.35, 3083
+2026-12-10 20:54:26  diag epoch 32: swav assignment entropy 6.442 (ln K 8.006), queue on
+2026-12-10 20:54:26  epoch 32/50 loss 7.3290 lr 0.2533 collapse 0.60 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 77, 2520, 92.76, 3083
+2026-12-10 20:54:47  diag epoch 33: swav assignment entropy 6.441 (ln K 8.006), queue on
+2026-12-10 20:54:47  epoch 33/50 loss 7.3032 lr 0.2301 collapse 0.61 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 79, 2310, 91.81, 3083
+2026-12-10 20:55:08  diag epoch 34: swav assignment entropy 6.460 (ln K 8.006), queue on
+2026-12-10 20:55:08  epoch 34/50 loss 7.2992 lr 0.2075 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 75, 2370, 91.96, 3083
+2026-12-10 20:55:29  diag epoch 35: swav assignment entropy 6.368 (ln K 8.006), queue on
+2026-12-10 20:55:29  epoch 35/50 loss 7.2812 lr 0.1854 collapse 0.61 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 78, 2430, 90.02, 3083
+2026-12-10 20:55:49  diag epoch 36: swav assignment entropy 6.360 (ln K 8.006), queue on
+2026-12-10 20:55:49  epoch 36/50 loss 7.2682 lr 0.1640 collapse 0.59 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 79, 2430, 92.24, 3083
+2026-12-10 20:56:10  diag epoch 37: swav assignment entropy 6.368 (ln K 8.006), queue on
+2026-12-10 20:56:10  epoch 37/50 loss 7.2514 lr 0.1434 collapse 0.61 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 78, 2430, 91.56, 3083
+2026-12-10 20:56:31  diag epoch 38: swav assignment entropy 6.351 (ln K 8.006), queue on
+2026-12-10 20:56:31  epoch 38/50 loss 7.2434 lr 0.1238 collapse 0.61 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 79, 2400, 91.16, 3083
+2026-12-10 20:56:52  diag epoch 39: swav assignment entropy 6.306 (ln K 8.006), queue on
+2026-12-10 20:56:52  epoch 39/50 loss 7.2252 lr 0.1053 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 79, 2340, 90.61, 3083
+2026-12-10 20:57:13  diag epoch 40: swav assignment entropy 6.284 (ln K 8.006), queue on
+2026-12-10 20:57:13  epoch 40/50 loss 7.2092 lr 0.0880 collapse 0.60 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 78, 2430, 91.40, 3083
+2026-12-10 20:57:34  diag epoch 41: swav assignment entropy 6.309 (ln K 8.006), queue on
+2026-12-10 20:57:34  epoch 41/50 loss 7.2189 lr 0.0720 collapse 0.60 time 0.3 min (1580 samples/s) gpu[T,MHz,W,MiB] 79, 2310, 92.50, 3083
+2026-12-10 20:57:55  diag epoch 42: swav assignment entropy 6.257 (ln K 8.006), queue on
+2026-12-10 20:57:55  epoch 42/50 loss 7.2055 lr 0.0574 collapse 0.60 time 0.3 min (1581 samples/s) gpu[T,MHz,W,MiB] 76, 2355, 90.75, 3083
+2026-12-10 20:58:16  diag epoch 43: swav assignment entropy 6.248 (ln K 8.006), queue on
+2026-12-10 20:58:16  epoch 43/50 loss 7.1812 lr 0.0443 collapse 0.60 time 0.3 min (1578 samples/s) gpu[T,MHz,W,MiB] 78, 2370, 90.42, 3083
+2026-12-10 20:58:37  diag epoch 44: swav assignment entropy 6.267 (ln K 8.006), queue on
+2026-12-10 20:58:37  epoch 44/50 loss 7.1755 lr 0.0328 collapse 0.60 time 0.3 min (1575 samples/s) gpu[T,MHz,W,MiB] 77, 2310, 90.78, 3083
+2026-12-10 20:58:57  diag epoch 45: swav assignment entropy 6.267 (ln K 8.006), queue on
+2026-12-10 20:58:58  epoch 45/50 loss 7.1812 lr 0.0229 collapse 0.60 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 74, 2340, 91.25, 3083
+2026-12-10 20:59:18  diag epoch 46: swav assignment entropy 6.235 (ln K 8.006), queue on
+2026-12-10 20:59:19  epoch 46/50 loss 7.1726 lr 0.0147 collapse 0.60 time 0.3 min (1577 samples/s) gpu[T,MHz,W,MiB] 78, 2355, 91.06, 3083
+2026-12-10 20:59:39  diag epoch 47: swav assignment entropy 6.247 (ln K 8.006), queue on
+2026-12-10 20:59:39  epoch 47/50 loss 7.1613 lr 0.0083 collapse 0.60 time 0.3 min (1582 samples/s) gpu[T,MHz,W,MiB] 75, 2385, 91.30, 3083
+2026-12-10 21:00:00  diag epoch 48: swav assignment entropy 6.239 (ln K 8.006), queue on
+2026-12-10 21:00:00  epoch 48/50 loss 7.1594 lr 0.0037 collapse 0.60 time 0.3 min (1583 samples/s) gpu[T,MHz,W,MiB] 78, 2400, 91.61, 3083
+2026-12-10 21:00:21  diag epoch 49: swav assignment entropy 6.235 (ln K 8.006), queue on
+2026-12-10 21:00:21  epoch 49/50 loss 7.1654 lr 0.0009 collapse 0.59 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 78, 2310, 89.59, 3083
+2026-12-10 21:00:42  diag epoch 50: swav assignment entropy 6.219 (ln K 8.006), queue on
+2026-12-10 21:00:42  epoch 50/50 loss 7.1672 lr 0.0000 collapse 0.60 time 0.3 min (1579 samples/s) gpu[T,MHz,W,MiB] 80, 2340, 92.11, 3083
+2026-12-10 21:00:47  final kNN 0.6822 probe top1 0.8404 macro F1 0.8383
+2026-12-10 21:00:47  DONE swav
